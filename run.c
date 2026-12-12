@@ -11,8 +11,8 @@
 // linux example:
 // ./run ./out/model.bin
 // windows example(s):
-// .\llama2.exe C:/Users/jonas/Code/ml/llama2.c/stories15M.bin -n 256 -i "There was a boy named jonas"
-// .\llama2.exe C:/Users/jonas/Code/ml/llama2.c/out/model.bin -n 256 -i "There was a boy named jonas"
+// .\llama2.exe C:/Users/jonas/code/ml/llama2.c/stories15M.bin -n 256 -i "There was a boy named jonas"
+// .\llama2.exe C:/Users/jonas/code/ml/llama2.c/out/model.bin -n 256 -i "There was a boy named jonas"
 // or:
 // .\llama2.exe D:/my_files/my_docs/ai/models/llama2.c/out/model.bin -n 256 -i "Once upon a time"
 // or use run.exe if compiled via build_msvc.bat
